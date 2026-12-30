@@ -65,3 +65,5 @@ Format the SD card in FAT32. The generated `.slc` files can then be copied to th
 ## Schematic and PCB Design
 
 The `/schematic_and_PCB` directory contains the KiCad schematic and PCB design files for Aeon.
+
+ECAD Forge · [Aeon v2.0 schematic](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Fnextguyover%2FAeon%2Fblob%2Fmain%2Fschematic_and_PCB%2FAeon.kicad_sch&view=schematic) · [Aeon v2.0 PCB](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Fnextguyover%2FAeon%2Fblob%2Fmain%2Fschematic_and_PCB%2FAeon.kicad_pcb&view=pcb)
